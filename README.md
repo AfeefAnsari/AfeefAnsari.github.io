@@ -23,6 +23,7 @@ Files already in the repo that are not in this ZIP (images, etc.) are untouched.
 
 ## Images
 Squares and banners look for these files in the repository root. If a file is missing, the square shows a plain tint and the banner is hidden.
+- `img-fusor.jpg` is included. The others still need adding:
 - `img-thermosim.jpg`, `img-orbital-mechanics.jpg`, `img-anduril-ai-grand-prix.jpg`, `img-fusor.jpg`
 Use landscape photos about 1600 px wide. The squares crop to the center.
 
@@ -34,3 +35,5 @@ A commented-out block is not included by default. To add a preview box that open
 ```
 <section><h2>Notes</h2><div class="notes"><iframe src="https://docs.google.com/document/d/YOUR_DOC_ID/pub?embedded=true" title="Preview of my notes" loading="lazy" tabindex="-1"></iframe><a class="notes-open" href="https://docs.google.com/document/d/YOUR_DOC_ID/pub">Open the full notes</a></div></section>
 ```
+
+The fusor photos are `fusor-*.jpg` in the repository root and are used on `project-fusor.html`.
